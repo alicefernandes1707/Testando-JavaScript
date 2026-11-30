@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Web Interativa com JavaScript</title>
+    <link rel="stylesheet" href="atividade3.css">
+</head>
+<body>
+    <section >
+    <button onclick="exibirMensagem()">
+    Clique aqui
+    </button>
+    <br>
+    <button ondblclick="duploClique()">
+        Duplo clique
+    </button>
+
+    <div id="suporte"
+        onmouseover="destacar"
+        onmouseout="resturar">Suporte técnico</div>
+
+   </section>
+
+   <section>
+    <div class="formulario">
+    <form>
+    <label>Nome:</label>
+    <input type="text" 
+    placeholder="Digte seu nome"
+    onfocus="nome()"></input>
+    <br><br>
+    <label>Email:</label>
+    <input type="e-mail" 
+    placeholder="Digte seu e-mail"
+    onfocus="email()"></input>
+    <br><br>
+    <label>Mensagem:</label><br>
+    <textarea rows="4"
+    placeholder="Digite sua mensagem"
+    onblur="agradecer()"></textarea>
+    <p id="mensagem"></p>
+    </form>
+    </div>
+    </section>
+    <br><br>
+
+    <section>
+        <p id="janela">
+            Redimensione a janela do navegador para testar!
+        </p>
+    </section>
+
+    <script src="atividade3.js" ></script>
+</body>
+</html>
