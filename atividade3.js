@@ -10,11 +10,11 @@ function duploClique() {
 
 // Função  destacar ao passar o mouse
 function destacar() {
-    document.getElementById("suporte")
+    document.getElementById("caixa")
     .style.backgroundColor ="red";
 }
 function resturar() {
-    document.getElementById("suporte")
+    document.getElementById("caixa")
     .style.backgroundColor="#373c46";
 }
 
