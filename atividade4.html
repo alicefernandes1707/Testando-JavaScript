@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade</title>
+    <link rel="stylesheet" href="atividade4.css">
+</head>
+<body>
+    <div class="formulario">
+    <h2>Formulário</h2>
+    <br><br>
+
+    <label>Nome:</label>
+    <input type="text" id="nome"
+    placeholder="Digite seu nome"
+    >
+
+    <br><br>
+
+    <label>Idade:</label>
+    <input type="number" id="idade"
+    placeholder="Digite sua idade"
+    onfocus="idade()">
+    <br><br>
+
+    <label>E-mail:</label>
+    <input type="email" id="email"
+    placeholder="Digite o seu e-mail"
+    onfocus="email()">
+    <br><br>
+
+    <label>Telefone:</label>
+    <input type="tel" id="telefone"
+    placeholder="Digite seu telefone"
+    onfocus="telefone()">
+    <br><br>
+
+    <label>Curso pretendido:</label>
+    <select id="curso" onchange="curso()">
+        <option value="">Selecione</option>
+        <option value="espanhol">Espanhol</option>
+        <option value="inglês">Inglês</option>
+        <option value="madarim">Madarim</option>
+    </select>
+    <br><br>
+
+    <label>Data de nascimento:</label>
+    <input type="date" id="data">
+    <br><br>
+
+    <label>Turno:</label>
+    <select id="turno" onchange="turno()">
+        <option value="">Selecione</option>
+        <option value="matutino">Matutino</option>
+        <option value="vespertino">Vespertino</option>
+        <option value="noturno">Noturno</option>
+    </select>
+    <br><br>
+
+    <button  onclick="cadastrar()">Cadastrar agora</button>
+    
+    <button type="reset" onclick="limpar()">Limpar</button>
+    <p id="test.cadastro"></p>
+
+    </div>
+    <script src="atividade4.js"></script>
+</body>
+</html>
