@@ -26,7 +26,6 @@ section {
     text-align: center;
 }
 
-
 button {
     background-color: #373c46;
     color: white;
@@ -52,7 +51,6 @@ button:hover {
     font-weight: bold;
     cursor: pointer;
 }
-
 
 .formulario {
     width: 100%;

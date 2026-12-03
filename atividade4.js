@@ -11,8 +11,8 @@ if (nome == ""){
         p.innerHTML = "Insira o seu nome.";
         p.style.color = "red";
 }
-else if (idade == ""){
-        p.innerHTML = "Insira a sua idade.";
+else if (idade == "" || idade <1){
+        p.innerHTML = "Inválido, insira a sua idade.";
         p.style.color = "red";
 }
 else if (email == ""){
@@ -32,15 +32,15 @@ else if (data == ""){
         p.style.color = "red";
 }
 else if (turno == ""){
-        p.innerHTML = "Escolha curso";
+        p.innerHTML = "Escolha turno";
         p.style.color = "red";
 }
 else{
     let i;
 
-    if (idade >=1 && idade <=11){
+    if (idade >= 1 && idade <=11){
         i="Você é criança";
-    }else if (idade >=12 && idade <=17){
+    }else if (idade >= 12 && idade <=17){
         i="Você é adolescente";
     }else if (idade>=18 && idade <=59){
         i="Você é adulto";

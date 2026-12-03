@@ -4,26 +4,32 @@
     box-sizing: border-box;
 }
 
+header{
+    text-align: center;
+    background-color: #373c46;
+    color: #ffffff;
+    font-size: 50px;
+    padding: 20px;
+}
+
 body {
     font-family: Arial, sans-serif;
     background-color: #f0f2f5;
-    min-height: 100vh;
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 25px;
-    padding: 30px;
+    gap: 50px;
 }
+
 .formulario {
     background-color: white;
-    width: 100%;
-    max-width: 500px;
+    width: 500px;
     padding: 25px;
     border-radius: 12px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     text-align: center;
+    margin: 0 auto;
 }
+
 button {
     background-color: #373c46;
     color: white;
@@ -35,7 +41,53 @@ button {
     font-size: 16px;
     transition: 0.3s;;
 }
+
 button:hover {
     background-color: #2563eb;
     transform: scale(1.05);
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    font-family: Arial, sans-serif;
+}
+
+input:focus, textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+}
+
+select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    font-family: Arial, sans-serif;
+}
+
+select:focus, textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+}
+
+footer {
+    text-align: center;
+    background-color: #373c46;
+    color: #ffffff;
+    font-size: 20px;
+    padding: 15px;
+    align-items: center;
 }
